@@ -25,7 +25,7 @@ The rules of the game follows "Wordle":
 ![4](https://user-images.githubusercontent.com/117612624/211127008-245f750f-7c03-4c59-8de1-be1903544eed.png)
 
 ## Installation
-* Clone this repository using the command: `https://github.com/akialter/jordle.git`
+* Clone this repository using the command: `git clone https://github.com/akialter/jordle.git`
 * `lib` folder was provided that contained necessary libraries for the application.
 * Run `javac --module-path [path_to_lib]/lib/ --add-modules=javafx.controls Jordle.java` on terminal to compile the program.
 * Modify `[path_to_lib]` as the path to `lib` folder in your system.
